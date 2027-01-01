@@ -1880,7 +1880,7 @@ packages:
   - ruff>=0.5.0,<=0.17.8 ; extra == 'test'
   - coverage>=7.5.4,<=7.18.1 ; extra == 'test'
   - prek>=0.2.28,<0.7.0 ; extra == 'test'
-  - ty>=0.0.12,<=0.0.19 ; extra == 'test'
+  - ty>=0.0.12,<=1.5.0 ; extra == 'test'
 - pypi: https://files.pythonhosted.org/packages/02/10/5da547df7a391dcde17f59520a231527b8571e6f46fc8efb02ccb370ab12/docutils-0.22.4-py3-none-any.whl
   name: docutils
   version: 0.22.4
